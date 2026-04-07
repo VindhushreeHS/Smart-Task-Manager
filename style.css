@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(194, 192, 160);
+    margin: 10px;
+}
+
+.main{
+    border: 1px solid;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: 100px;
+    margin-left: 300px;
+    padding: 10px;
+    width: 800px;
+    
+    
+    text-align: center;
+    background-color: rgb(158, 124, 96);
+}
+
+.completed{
+    color: grey;
+    text-decoration: line-through;
+}
+
+li {
+  list-style: none;
+  margin: 10px auto;
+  padding: 10px;
+  width: 400px;
+  background-color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 15px;
+
+}
+
+#taskInput{
+    width: 250px;
+    height: 30px;
+}
+
+#filtertask{
+    margin-left: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+
+#searchInput{
+    margin-top: 30px;
+    width: 250px;
+    height: 30px;
+}
